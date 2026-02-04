@@ -1,13 +1,13 @@
-# Getting Started
+333333# Getting Started
 
 This guide will help you set up the Aden Agent Framework and build your first agent.
 
 ## Prerequisites
 
 - **Python 3.11+** ([Download](https://www.python.org/downloads/)) - Python 3.12 or 3.13 recommended
-- **pip** - Package installer for Python (comes with Python)
+- **pip** - Package installer for Python (comes bundled with Python)
 - **git** - Version control
-- **Claude Code** ([Install](https://docs.anthropic.com/claude/docs/claude-code)) - Optional, for using building skills
+- **Claude Code** ([Install](https://docs.anthropic.com/claude/docs/claude-code)) - Optional, for building agents using Claude skills
 
 ## Quick Start
 
@@ -20,6 +20,9 @@ cd hive
 
 # 2. Run automated setup
 ./quickstart.sh
+
+# Windows (PowerShell/Git Bash)
+bash quickstart.sh
 
 # 3. Verify installation (optional, quickstart.sh already verifies)
 python -c "import framework; import aden_tools; print('✓ Setup complete')"
@@ -48,7 +51,10 @@ Follow the interactive prompts to:
 
 ```bash
 # Create exports directory if it doesn't exist
+# macOS/Linux
 mkdir -p exports/my_agent
+# Windows (PowerShell)
+mkdir exports\my_agent
 
 # Create your agent structure
 cd exports/my_agent
@@ -64,7 +70,10 @@ If you prefer to start with code rather than CLI wizards, check out the manual a
 
 ```bash
 # View the minimal example
+# macOS/Linux
 cat core/examples/manual_agent.py
+# Windows
+type core\examples\manual_agent.py
 
 # Run it (no API keys required)
 PYTHONPATH=core python core/examples/manual_agent.py
